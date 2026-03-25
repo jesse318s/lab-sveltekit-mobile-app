@@ -4,9 +4,11 @@
 	"scripts": {
 		"dev": "vite dev",
 		"build": "vite build",
-		"preview": "vite preview"
+		"preview": "vite preview",
+		"sync": "npm run build && npx cap sync"
 	},
 	"devDependencies": {
+		"@capacitor/cli": "^8.2.0",
 		"@fontsource/fira-mono": "^5.0.0",
 		"@neoconfetti/svelte": "^2.0.0",
 		"@sveltejs/adapter-static": "^3.0.1",
@@ -21,7 +23,6 @@
 	"type": "module",
 	"dependencies": {
 		"@capacitor/android": "^8.2.0",
-		"@capacitor/cli": "^8.2.0",
 		"@capacitor/core": "^8.2.0",
 		"@capacitor/ios": "^8.2.0"
 	}
