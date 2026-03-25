@@ -9,7 +9,7 @@
 	"devDependencies": {
 		"@fontsource/fira-mono": "^5.0.0",
 		"@neoconfetti/svelte": "^2.0.0",
-		"@sveltejs/adapter-auto": "^3.0.0",
+		"@sveltejs/adapter-static": "^3.0.1",
 		"@sveltejs/kit": "^2.55.0",
 		"svelte": "^5.2.2",
 		"vite": "^8.0.0"
@@ -18,5 +18,11 @@
 		"cookie": "^0.7.2",
 		"esbuild": "^0.25.0"
 	},
-	"type": "module"
+	"type": "module",
+	"dependencies": {
+		"@capacitor/android": "^8.2.0",
+		"@capacitor/cli": "^8.2.0",
+		"@capacitor/core": "^8.2.0",
+		"@capacitor/ios": "^8.2.0"
+	}
 }

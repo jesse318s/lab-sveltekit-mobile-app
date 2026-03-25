@@ -1,0 +1,5 @@
+{
+  "appId": "com.lab_sveltekit_mobile_app.app",
+  "appName": "lab-sveltekit-mobile-app",
+  "webDir": "build"
+}
